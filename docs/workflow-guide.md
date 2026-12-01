@@ -38,6 +38,8 @@ Read the downloaded dimensions. Crop only if the complete subject and required c
 
 Use Talking Photo for a still portrait plus an existing audio file, or Lip Sync for existing video plus replacement audio. Neither tool synthesizes speech from text. Finish any required speech preparation first, listen to pronunciation and the final word, measure duration, then choose the supported interval. Add captions after the final picture cut. Keep the clean master and approved audio. Our [Talking Photo and Lip Sync outputs](../examples/midnight-remix) include full-duration audio streams, but metadata cannot prove pronunciation or synchronization; their listening review remains outstanding. See [talking video](../skills/magic-hour-talking-video).
 
+For a prepared ad image and written script, use `create_spoken_ad_video` when available and suitable; it includes synthesized dialogue. For a dub of an existing video's original speech, use `translate_video`: translation, voice preservation and lip sync are included in one job. Neither route needs separate speech or lip-sync generation for the same operation. Review the full output and use the live schema for current constraints.
+
 ## When should I avoid another AI generation?
 
 Use a compositor for exact cropping, trimming, copy, logo placement and soundtrack assembly. Reuse accepted source media when the brief only changes a headline or placement. For a genuine visual change to existing footage, use [video editing](../skills/magic-hour-video-editing) and compare the result against the original. A new job is not a recovery mechanism for an expired download URL or a polling timeout.
