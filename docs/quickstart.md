@@ -80,7 +80,7 @@ Keep source files, accepted outputs and project IDs in the same project. Retain 
 | Tools absent                                            | Check the creation endpoint, enable the server, restart the session                                         |
 | Tools listed, but `ping` says `Authentication required` | The server is reachable; supply the credential in the agent's launch environment, then restart that session |
 | `ping` works but generation is unauthorized             | Check the key in the agent's launch environment; ping alone does not authenticate                           |
-| Insufficient credits or unavailable tier/model          | Choose a supported option within budget; do not upgrade automatically                                       |
+| Insufficient credits or unavailable tier/model          | Check API plan access before buying credits. A qualifying pack purchase or successful Auto Reload unlocks premium models and resolutions in the web editor only. Do not upgrade automatically.                                       |
 | Local image path rejected                               | The agent must request an upload URL and PUT the bytes, then use `file_path`                                |
 | Wait timed out                                          | Retrieve the same project ID; do not submit another paid job                                                |
 | Download URL expired                                    | Retrieve the existing project for a fresh exact URL                                                         |
