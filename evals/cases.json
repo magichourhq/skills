@@ -1,0 +1,130 @@
+[
+  {
+    "id": "i2v-animate-portrait",
+    "prompt": "Animate this portrait photo into a short video scene while keeping the person recognizable",
+    "expected_skill": "magic-hour-image-to-video",
+    "required_terms": [
+      "create_video_from_image",
+      "wait_for_video_project"
+    ]
+  },
+  {
+    "id": "face-swap-video",
+    "prompt": "Put my face from this photo into an existing video clip and preserve the original performance",
+    "expected_skill": "magic-hour-face-swap",
+    "required_terms": [
+      "swap_face_in_video"
+    ]
+  },
+  {
+    "id": "image-editing-batch",
+    "prompt": "Edit a folder of product photos to replace the background while preserving the product",
+    "expected_skill": "magic-hour-image-editing",
+    "required_terms": [
+      "edit_image"
+    ]
+  },
+  {
+    "id": "talking-photo-lip-sync",
+    "prompt": "Make this still portrait speak from my supplied voice recording using Talking Photo or lip-sync",
+    "expected_skill": "magic-hour-talking-video",
+    "required_terms": [
+      "create_talking_photo",
+      "create_lip_sync_video"
+    ]
+  },
+  {
+    "id": "text-to-video-surreal",
+    "prompt": "Generate an original surreal short video from a text prompt with no starting photo",
+    "expected_skill": "magic-hour-text-to-video",
+    "required_terms": [
+      "create_video_from_text"
+    ]
+  },
+  {
+    "id": "media-general-cli-and-translate",
+    "prompt": "Translate and dub this video into Spanish and check my Magic Hour account via MCP or mh CLI",
+    "expected_skill": "magic-hour-media",
+    "required_terms": [
+      "translate_video",
+      "get_account_info",
+      "mh login",
+      "mh whoami"
+    ]
+  },
+  {
+    "id": "broad-ai-video",
+    "prompt": "Create a finished AI video from my brief and choose the right Magic Hour video workflow",
+    "expected_skill": "ai-video-generation",
+    "required_terms": [
+      "Image-to-Video",
+      "translate_video",
+      "wait_for_video_project",
+      "list_saved_items"
+    ]
+  },
+  {
+    "id": "creator-remix-reference",
+    "prompt": "Study this supplied reference video format and remix it into an original creator short",
+    "expected_skill": "creator-video-remix",
+    "required_terms": [
+      "Magic Hour"
+    ]
+  },
+  {
+    "id": "character-replace-motion",
+    "prompt": "Replace the whole character in this footage and transfer the performance motion onto a fox character",
+    "expected_skill": "magic-hour-character-replace",
+    "required_terms": [
+      "replace_character_in_video"
+    ]
+  },
+  {
+    "id": "ugc-product-ad",
+    "prompt": "Create a creator-style UGC product video ad with a presenter speaking our script",
+    "expected_skill": "magic-hour-ugc-ad-video",
+    "required_terms": [
+      "Magic Hour"
+    ]
+  },
+  {
+    "id": "video-editing-repurpose",
+    "prompt": "Edit existing video footage with subtitles, restyling, and precise local trim and crop",
+    "expected_skill": "magic-hour-video-editing",
+    "required_terms": [
+      "Magic Hour"
+    ]
+  },
+  {
+    "id": "product-visuals-hero",
+    "prompt": "Generate controlled ecommerce product photography with exact packaging geometry and copy space",
+    "expected_skill": "magic-hour-product-visuals",
+    "required_terms": [
+      "Magic Hour"
+    ]
+  },
+  {
+    "id": "brand-kit-reusable",
+    "prompt": "Build a reusable brand kit with exact logos, colors, and editable layouts",
+    "expected_skill": "magic-hour-brand-kit",
+    "required_terms": [
+      "Magic Hour"
+    ]
+  },
+  {
+    "id": "remotion-programmatic-video",
+    "prompt": "Build and render a programmatic Remotion video combining Magic Hour voiceovers and animated stills",
+    "expected_skill": "magic-hour-remotion",
+    "required_terms": [
+      "Remotion"
+    ]
+  },
+  {
+    "id": "quality-review-inspection",
+    "prompt": "Inspect generated video and audio outputs before delivery using contact-sheet, black-frame, and metadata checks",
+    "expected_skill": "ai-media-quality-review",
+    "required_terms": [
+      "contact"
+    ]
+  }
+]
