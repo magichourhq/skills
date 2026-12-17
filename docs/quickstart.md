@@ -48,6 +48,18 @@ The single quotes retain a variable reference rather than placing the key in the
 
 For **Claude's custom connector**, use the [maintained connection guide](https://github.com/magichourhq/magic-hour-mcp/blob/main/user.md#connect-with-claude): add the creation endpoint, select **Connect**, sign in to Magic Hour and select **Allow**. This flow creates the connector's API key automatically; do not paste a key into the authorization screen. Verify access with `get_account_info`. Connector setup and skill installation are separate; use your client's supported skill installation flow. For an existing API integration, keep the official [Python](https://github.com/magichourhq/magic-hour-python) or [Node](https://github.com/magichourhq/magic-hour-node) SDK and the [API quick start](https://docs.magichour.ai/get-started/quick-start).
 
+### Or use the Magic Hour CLI (`mh`) in terminal workflows
+
+For coding agents with shell access (Claude Code, Codex, Gemini CLI, or scripts), the official [Magic Hour CLI](https://github.com/magichourhq/magic-hour-cli) handles browser sign-in, automatic local file uploads, polling, and downloads without loading MCP tool schemas into context:
+
+```sh
+curl -fsSL https://magichour.ai/install.sh | sh
+mh login
+mh whoami
+```
+
+`mh login` opens browser approval and saves an API key locally (Homebrew `brew install magichourhq/tap/mh` and Scoop on Windows are also supported). For scripts and non-interactive agents, set `MAGIC_HOUR_API_KEY` in the environment instead. Estimate credits before generating with `mh image estimate`, `mh video estimate`, or `mh audio estimate`.
+
 ## Make one useful result
 
 Start with one photo and one short scene. No photo available for a trial? Use our [fictional portrait](../examples/midnight-remix/portrait.png); you do not need to generate a starting image first. Five minutes is a setup target, not a render-time guarantee: account setup, queues, chosen models and repairs affect elapsed time.
