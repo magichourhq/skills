@@ -62,6 +62,7 @@ Prefer a native plugin? See [Claude Code and Codex plugin installation, plus Cur
 | Build or apply a brand kit                  | [magic-hour-brand-kit](skills/magic-hour-brand-kit)                         | Deliver exact identity rules, editable sources and finished applications                          |
 | Create a product listing image set          | [magic-hour-marketplace-images](skills/magic-hour-marketplace-images)       | Preserve the actual product and compose useful images from verified facts                         |
 | Turn a source into a narrated explainer     | [magic-hour-explainer-video](skills/magic-hour-explainer-video)             | Ground the script, finish speech, reuse a visual identity and assemble the complete cut           |
+| Build a programmatic Remotion video         | [magic-hour-remotion](skills/magic-hour-remotion)                           | Cache Magic Hour speech, stills and B-roll by hash and sync frames in Remotion React code         |
 | Review generated media before delivery      | [ai-media-quality-review](skills/ai-media-quality-review)                   | Produce metadata, contact sheets and diagnostics, then record pass, fail or unverified criteria   |
 
 Install one: `npx skills add magichourhq/skills --skill magic-hour-image-editing`. Install all: `npx skills add magichourhq/skills --skill '*'`. Each skill works independently; you do not need the whole collection for a single job.
