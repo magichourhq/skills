@@ -20,7 +20,12 @@ Do not spend Magic Hour credits on scenes that React renders more cleanly and fo
 - **Keep in Remotion React:** title cards, kinetic typography, product UI mockups, metrics, charts, lower thirds, logos, captions and clean transitions.
 - **Generate with Magic Hour:** voiceovers (`ai_voice_generator_create_audio` or `ai_voice_cloner_create_audio`), custom hero stills (`generate_image` or `edit_image`), animated B-roll (`create_video_from_image`), talking presenters (`create_talking_photo`) and lip-synced footage (`create_lip_sync_video`).
 
-Check the cache first. For each new narration beat, call `estimate_audio` with the chosen voice tool and the final script's `character_count`. Quote new stills with `estimate_image` and motion with `estimate_video`. Total the estimates before starting any jobs and respect the user's budget. If no spending limit is set, state the expected assets and estimated credits before submitting paid jobs.
+Check the cache first. Estimate only new assets before starting any jobs.
+
+- For each narration beat, call `estimate_audio` with `tool` set to `ai-voice-generator` or `ai-voice-cloner` and `character_count` set to the length of that beat's final `style.prompt`.
+- Use `estimate_image` for stills and `estimate_video` for supported video tools such as `image-to-video`. For talking photos and lip sync, use the [published rates](https://docs.magichour.ai/api-reference/models) for the selected mode and duration or frame count. If you can't verify a cost, pause that job.
+
+Total the estimates and respect the user's budget. If no spending limit is set, state the expected assets and estimated credits before submitting paid jobs.
 
 ## Generate assets outside React and cache them by content hash
 
@@ -31,7 +36,8 @@ Follow the caching workflow in [asset caching and timing](references/asset-cachi
 1. Keep job records in a private, untracked `.magic-hour/manifest.json` outside Remotion's public directory. Put only media intended for the bundle in `public/magic-hour/` and load it with `staticFile("magic-hour/...")`.
 2. Look up each asset by slot and input hash. Reuse a matching, decodable file for code, typography and timing edits.
 3. If the file is missing or damaged, recover the matching job by `project_id`. Use the same ID after a timeout or an expired download link.
-4. For new work, save the input hash and `project_id` as soon as creation returns. After download, record the relative path, measured duration and actual credits charged.
+4. Before each new job, save its input hash and a unique `Idempotency-Key` when the tool supports one. Send that key on the first request. Save `project_id` immediately on acceptance. If the request times out without an ID, [reconcile it before retrying](references/asset-caching-and-timing.md#recover-an-interrupted-request).
+5. After download, record the relative path, measured duration and actual credits charged.
 
 ## Build audio first, then lock frame durations
 
