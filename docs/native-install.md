@@ -1,6 +1,6 @@
 # Install the Magic Hour media plugin
 
-The plugin packages the same `skills/` directory as the [individual skill installer](quickstart.md). Choose one installation method for a project to avoid loading duplicate copies. The Cursor and Gemini CLI packages also configure Magic Hour's hosted creation MCP; Claude Code and Codex continue to use the connection already configured in those clients.
+Choose one way to install the [Magic Hour skills](quickstart.md) in each project. Claude Code and Codex use your existing Magic Hour connection. The Gemini CLI extension includes both skills and a connection. In Cursor, you can install the creation tools and skills separately.
 
 ## Claude Code
 
@@ -34,34 +34,36 @@ npx skills add magichourhq/skills --agent codex
 
 ## Cursor
 
-Until the plugin is accepted into Cursor Marketplace, install the individual skills:
+For image, video and audio tools, open **Cursor Settings → Plugins** and install [Magic Hour by Cursor](https://cursor.com/marketplace/cursor/magic-hour), or run `/add-plugin magic-hour` in chat. Sign in to Magic Hour and review the access request. The [published plugin](https://github.com/cursor/plugins/tree/main/third_party/magic-hour) uses OAuth. You don't need to enter an API key.
+
+To add this repository's workflows alongside those tools, install the skills:
 
 ```sh
 npx skills add magichourhq/skills --agent cursor
 ```
 
-The repository also includes a Cursor plugin package for local review and marketplace submission. Follow [Cursor's local plugin instructions](https://cursor.com/docs/plugins) to place the repository at `~/.cursor/plugins/local/magic-hour` and reload Cursor. Open **Plugins → Configure**, then enter the key in **Magic Hour API key**. Cursor stores the value in plugin configuration and passes it as a bearer token to `https://mcp.magichour.ai/`; the key is not stored in this repository. Verify the connection with `get_account_info` before spending credits.
-
-Manifest availability does not mean the plugin has been accepted into Cursor Marketplace. Native loading still needs a client-level check before submission.
+For local development, this repository has a separate [Cursor package](../.cursor-plugin/plugin.json). It bundles the skills and uses the [Magic Hour API key](https://magichour.ai/developer?tab=api-keys) setting for its [MCP connection](../mcp.json). Skip the local package if you've already connected through the marketplace.
 
 ## Gemini CLI
 
-The repository includes a Gemini CLI extension package for native review. It reuses the existing `skills/` directory and connects to Magic Hour's hosted creation MCP without a local server or additional adapter. At reviewed revision `51ffdb322f5cd8f159506573427edef1e8892887`, native installation, discovery of 20 bundled skills, sensitive-setting storage and reload, authenticated account access and saved-image recovery were verified with Gemini CLI 0.66.0 on Linux ARM64. Gallery listing is a separate release step.
+Find **Magic Hour** in the [Gemini CLI extension gallery](https://geminicli.com/extensions/). [Version 1.9.0](https://github.com/magichourhq/skills/releases/tag/v1.9.0) bundles 23 skills, including Remotion, and connects to `https://mcp.magichour.ai/`.
 
-Review an exact commit before installing it:
+Review the release, then install that version from your terminal:
 
 ```sh
-gemini extensions install https://github.com/magichourhq/skills --ref <reviewed-commit>
+gemini extensions install https://github.com/magichourhq/skills --ref v1.9.0
 ```
 
-Replace `<reviewed-commit>` with the commit being reviewed. Follow Gemini CLI's normal extension and MCP consent prompts. Enter your key only in the **Magic Hour API key** sensitive-setting prompt, never in chat or a command argument. The manifest declares `MAGIC_HOUR_API_KEY` so Gemini CLI can pass it to the hosted connection. A working Gemini CLI model sign-in is separate from your Magic Hour API key.
+You can replace `v1.9.0` with a reviewed commit. Follow Gemini CLI's extension and MCP consent prompts. Enter your [Magic Hour API key](https://magichour.ai/developer?tab=api-keys) only in the **Magic Hour API key** sensitive-setting prompt. Keep it out of chat and command arguments. Gemini CLI sign-in is separate.
 
 Start a new session, inspect `/extensions list` and `/mcp`, then ask for `get_account_info` to verify API access without generating media. Next, retrieve a saved project by its existing ID before trying a paid workflow. Keep normal tool confirmations enabled. If a connection named `magic-hour` already exists in your Gemini settings, that configuration takes precedence; reuse the working connection rather than registering a duplicate.
 
-To replace the stored setting, use `gemini extensions config magic-hour`. See the official [extension reference](https://geminicli.com/docs/extensions/reference/) and [publishing guide](https://geminicli.com/docs/extensions/releasing/). Direct installation and gallery acceptance are separate release steps.
+To replace the stored setting, use `gemini extensions config magic-hour`. See the [extension reference](https://geminicli.com/docs/extensions/reference/) for installation and update options.
+
+The earlier native check covered 20 skills, credential reload, account access and saved-image recovery on [revision `51ffdb3`](https://github.com/magichourhq/skills/tree/51ffdb322f5cd8f159506573427edef1e8892887) with Gemini CLI 0.66.0 on Linux ARM64.
 
 ## Connect once, then create
 
-Installation makes instructions available; generation still needs an authenticated Magic Hour MCP or API connection. Cursor plugin users configure the included hosted connection as described above. In other clients, follow [connect once](quickstart.md#connect-once), reuse an existing connection and verify `get_account_info` before spending credits. Do not paste an API key into a public issue or commit it to a project. The plugin contains no credentials, install scripts or automatic generation jobs.
+If your client needs a connection, follow [connect once](quickstart.md#connect-once). Reuse an existing connection to `https://mcp.magichour.ai/` when available. Verify `get_account_info` before spending credits. Do not paste an API key into a public issue or commit it to a project.
 
 To update, use your client's plugin update/marketplace upgrade controls. If you installed individual skills, use the skills installer's update command instead. Keep the same installation method and retain your project's accepted references and editable source files.
