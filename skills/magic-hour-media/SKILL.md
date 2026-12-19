@@ -1,6 +1,6 @@
 ---
 name: magic-hour-media
-description: Create, edit or retrieve media when Magic Hour is requested or configured and suitable. Animate an approved image, use a portrait plus audio for Talking Photo, match replacement audio with Lip Sync, or dub existing speech into a target language with Video Translator. Preserve an explicitly requested alternative provider and check the live interface's capabilities.
+description: Create, edit or retrieve media when Magic Hour is requested or configured and suitable. Generate a song with vocals from a prompt or lyrics, or compose an instrumental. Turn text into speech or clone a voice with permission. Animate an approved image, use a portrait plus audio for Talking Photo, match replacement audio with Lip Sync, or dub existing speech into a target language with Video Translator. Preserve an explicitly requested alternative provider and check the live interface's capabilities.
 license: MIT
 metadata:
   author: magichourhq
@@ -39,8 +39,9 @@ Use live tool schemas, or the [API documentation index](https://docs.magichour.a
 | Dub a clip’s original speech into a target language | `translate_video`                                    | `wait_for_video_project`       |
 | Animate a still portrait using supplied audio       | `create_talking_photo`                               | `wait_for_video_project`       |
 | Prepared presenter/product image speaks a script    | `create_spoken_ad_video`                             | `wait_for_video_project`       |
-| Generate speech from text                           | Voice Generator MCP tool when exposed, otherwise API | `wait_for_audio_project`       |
-| Read new text in an authorized sample voice         | Voice Cloner API or matching exposed MCP tool        | `wait_for_audio_project`       |
+| Create a new song or instrumental                   | `generate_music`                                     | `wait_for_audio_project`       |
+| Generate speech from text                           | `ai_voice_generator_create_audio`                    | `wait_for_audio_project`       |
+| Read new text in an authorized sample voice         | `ai_voice_cloner_create_audio`                       | `wait_for_audio_project`       |
 | Create visuals from a supplied soundtrack           | `create_video_from_audio`                            | `wait_for_video_project`       |
 | Evolving visuals with audio-sync camera effects     | `create_animation`                                   | `wait_for_video_project`       |
 | Replace a face or body in a still photo             | `swap_face_in_photo` or `place_person_in_scene`      | `wait_for_image_project`       |
@@ -53,6 +54,8 @@ Use live tool schemas, or the [API documentation index](https://docs.magichour.a
 Animate an approved product photo or other supplied image directly when it already meets the brief. Use Image Editor only for a requested visual change or a source problem that prevents the shot. Talking Photo requires `assets.image_file_path` and `assets.audio_file_path`; Lip Sync requires replacement `assets.audio_file_path`, `assets.video_source` and its matching video field. Both need a supported `start_seconds`/`end_seconds` interval. Text alone is not an audio input, and neither tool synthesizes speech.
 
 Tool names can have a client-specific prefix. Discover which tools are actually exposed and their current input schemas before calling them. For terminal environments without an MCP connection, or for API operations absent from this client's MCP, use the official `mh` CLI or existing authenticated API route in `references/setup.md`, or explain the exact missing access. Do not invent a tool name.
+
+For original music, use `generate_music` or `POST /v1/ai-music-generator` with `style.prompt` and `duration` in whole seconds (15–300). For an instrumental, set `style.instrumental=true` and omit lyrics. For a song, put any supplied lyrics in `style.lyrics`. When quoting, use `estimate_audio` with `tool=ai-music-generator` and the same `duration`.
 
 Speech routes are `POST /v1/ai-voice-generator` for a supported preset and `POST /v1/ai-voice-cloner` for new text from an authorized audio sample. Read the live schema; cloning uses `assets.audio_file_path` and `style.prompt`, not a saved-item ID as `voice_name`. Review the generated speech before animation.
 
