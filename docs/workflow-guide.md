@@ -42,7 +42,7 @@ For a prepared ad image and written script, use `create_spoken_ad_video` when av
 
 ## When should I avoid another AI generation?
 
-Use a compositor for exact cropping, trimming, copy, logo placement and soundtrack assembly. Reuse accepted source media when the brief only changes a headline or placement. For a genuine visual change to existing footage, use [video editing](../skills/magic-hour-video-editing) and compare the result against the original. A new job is not a recovery mechanism for an expired download URL or a polling timeout.
+For a finished Magic Hour video, the [video editing skill](../skills/magic-hour-video-editing) can reuse the project ID to trim, reframe, join clips or add text or audio when the client exposes those MCP tools. These edits use no generation credits. Use a compositor for custom layouts or unsupported edits. Compare the result against the original. A new job is not a recovery mechanism for an expired download URL or a polling timeout.
 
 ## Which Magic Hour model is best?
 
