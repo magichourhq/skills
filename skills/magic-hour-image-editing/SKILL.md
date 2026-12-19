@@ -62,6 +62,14 @@ If it fails, name the failure. Revise from the original when identity drifted; u
 
 Use the exact download URL, retrieve the same project if it expires, and save a durable file when requested. Return the edited image, project ID, and limitations. If you cannot inspect the image, say so rather than reporting it as verified.
 
+## Make different edits of one original
+
+When the user asks for alternatives, name each one and start from the same original. Each `edit_image` request takes one prompt. Use separate requests for different prompts, with one output per prompt unless the user specifies otherwise.
+
+Before spending, use `estimate_image` (`GET /v1/estimate/image`) with `tool=ai-image-editor` and the same model, resolution and image count as each planned request. Reuse the quote for identical settings and count it once per request. Check plan eligibility and balance separately. If the total exceeds the authorized budget, narrow the set within the user's instructions or ask which alternatives to keep.
+
+Keep each name with its project ID and `credits_charged` in a private record. Recover missing files by ID. Leave uncertain submissions pending until reconciled. Check each result against the original, deliver the files under distinct names and report the total charged and any unresolved costs.
+
 ## Apply the same edit to a folder
 
 1. **Choose the inputs.** List the supported originals directly in the requested folder. Include subfolders only when requested and skip the output folder. Choose a separate output directory and a distinct destination for each original, including files with the same stem. Keep a local batch record there with the input list, destinations, edit instructions and settings, approvals, and each file's status. Save using the actual output format and preserve existing files.
