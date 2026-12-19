@@ -36,7 +36,7 @@ Choose your agent; this installs the photo-to-video workflow. Use the cookbook b
 
 ## Choose your workflow
 
-Prefer a native plugin? See [Claude Code and Codex plugin installation, plus Cursor packaging](docs/native-install.md). The plugin uses the same skills and your existing Magic Hour connection.
+Prefer a native plugin? See [installation for Antigravity, Claude Code, Codex, Cursor and Gemini CLI](docs/native-install.md) to choose how to add skills and connect your account.
 
 | I want to…                                  | Skill                                                                       | What it adds beyond a tool call                                                                   |
 | ------------------------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |

@@ -1,6 +1,19 @@
 # Install the Magic Hour media plugin
 
-Choose one way to install the [Magic Hour skills](quickstart.md) in each project. Claude Code and Codex use your existing Magic Hour connection. The Gemini CLI extension includes both skills and a connection. In Cursor, you can install the creation tools and skills separately.
+Choose one way to install the [Magic Hour skills](quickstart.md) in each project. Antigravity, Claude Code and Codex use your existing Magic Hour connection. The Gemini CLI extension includes both skills and a connection. In Cursor, you can install the creation tools and skills separately.
+
+## Antigravity
+
+Review the [plugin manifest](../.antigravity-plugin/plugin.json), then run these commands in your terminal.
+
+```sh
+agy plugin install https://github.com/magichourhq/skills
+agy plugin list --json
+```
+
+Look for `magic-hour` and its skills. Try `/ai-media-quality-review` on an existing clip to check for black frames and silent sections. The [local inspection script](../skills/ai-media-quality-review/scripts/inspect_media.py) uses Python 3.9 or later, FFmpeg and FFprobe. It spends no generation credits.
+
+The plugin installs skills only. For generation, reuse your [Magic Hour MCP](https://magichour.ai/mcp) connection or the [Magic Hour CLI](https://github.com/magichourhq/magic-hour-cli). Ask for a cost estimate before creating media. See [Antigravity's plugin guide](https://antigravity.google/docs/marketplace/) for installation options.
 
 ## Claude Code
 

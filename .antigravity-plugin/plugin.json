@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "magic-hour",
+  "displayName": "Magic Hour",
+  "version": "1.9.0",
+  "description": "Turn product photos into short videos, build editable Remotion scenes and check finished media. Generation uses your connected Magic Hour account and credits.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Estimate the cost of animating this product photo before generating anything.",
+    "Build a Remotion intro from my existing clips with an editable headline.",
+    "Check this video for black frames, silent sections and playback issues."
+  ],
+  "author": { "name": "Magic Hour", "url": "https://magichour.ai" },
+  "homepage": "https://magichour.ai/mcp",
+  "repository": "https://github.com/magichourhq/skills",
+  "license": "MIT",
+  "keywords": ["image-to-video", "remotion", "media-review"]
+}
