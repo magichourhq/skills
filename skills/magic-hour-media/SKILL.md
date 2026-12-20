@@ -47,8 +47,10 @@ Use live tool schemas, or the [API documentation index](https://docs.magichour.a
 | Restyle existing footage                            | `edit_video`                                         | `wait_for_video_project`       |
 | Reinterpret footage in an animation/art style       | `restyle_video`                                      | `wait_for_video_project`       |
 | Caption the final picture and speech                | `add_subtitles_to_video`                             | `wait_for_video_project`       |
-| Exact headline, crop, trim or assembled layout      | Available local editor/compositor                    | Inspect the exported file      |
+| Trim, reframe, title or join finished videos        | `trim_video`, `reframe_video`, `add_text_to_video` or `join_videos` when exposed | `wait_for_video_project`       |
 | Retrieve a known project                            | No new creation call                                 | Matching wait or retrieve tool |
+
+For trims, reframing or titles, pass the completed video project `id` from the connected account. For joins, pass `ids` in playback order. These tools save a new project without spending credits. Keep the original. Use a local editor for unsupported files or layouts.
 
 Animate an approved product photo or other supplied image directly when it already meets the brief. Use Image Editor only for a requested visual change or a source problem that prevents the shot. Talking Photo requires `assets.image_file_path` and `assets.audio_file_path`; Lip Sync requires replacement `assets.audio_file_path`, `assets.video_source` and its matching video field. Both need a supported `start_seconds`/`end_seconds` interval. Text alone is not an audio input, and neither tool synthesizes speech.
 
