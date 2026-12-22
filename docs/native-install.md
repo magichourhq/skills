@@ -1,6 +1,6 @@
 # Install the Magic Hour media plugin
 
-Choose one way to install the [Magic Hour skills](quickstart.md) in each project. Antigravity, Claude Code and Codex use your existing Magic Hour connection. The Gemini CLI extension includes both skills and a connection. In Cursor, you can install the creation tools and skills separately.
+Choose one way to install the [Magic Hour skills](quickstart.md) in each project. Antigravity, Claude Code and Codex use your existing Magic Hour connection. The Gemini CLI extension includes both skills and a connection. In Cursor, you can install the creation tools and skills separately. The Hermes Agent plugin includes one general skill and a connection.
 
 ## Antigravity
 
@@ -74,6 +74,17 @@ Start a new session, inspect `/extensions list` and `/mcp`, then ask for `get_ac
 To replace the stored setting, use `gemini extensions config magic-hour`. See the [extension reference](https://geminicli.com/docs/extensions/reference/) for installation and update options.
 
 The earlier native check covered 20 skills, credential reload, account access and saved-image recovery on [revision `51ffdb3`](https://github.com/magichourhq/skills/tree/51ffdb322f5cd8f159506573427edef1e8892887) with Gemini CLI 0.66.0 on Linux ARM64.
+
+## Hermes Agent
+
+Hermes 1.0.6 or later can install the [Magic Hour package](../distribution/hermes) and sign you in through your browser:
+
+```sh
+hermes plugins install magichourhq/skills/distribution/hermes --enable
+hermes mcp login magic-hour
+```
+
+Start a new session, then ask Hermes to check your Magic Hour balance. Hermes asks for your approval before it uses Magic Hour tools. The [package README](../distribution/hermes/README.md) lists what the plugin sends to Magic Hour and when it spends credits.
 
 ## Connect once, then create
 

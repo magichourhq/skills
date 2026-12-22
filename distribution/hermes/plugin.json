@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "magic-hour",
+  "version": "1.0.0",
+  "description": "Create and edit images, videos, speech and music with your Magic Hour account.",
+  "author": {
+    "name": "Magic Hour",
+    "url": "https://magichour.ai"
+  },
+  "homepage": "https://magichour.ai/mcp",
+  "repository": "https://github.com/magichourhq/skills",
+  "license": "MIT",
+  "keywords": ["image-generation", "video-generation", "lip-sync", "face-swap", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "magic-hour": {
+          "trust": "untrusted",
+          "timeout": 360
+        }
+      }
+    }
+  }
+}
