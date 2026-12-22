@@ -45,6 +45,16 @@ Start a new session if the current session has not picked up the skills. Ask for
 npx skills add magichourhq/skills --agent codex
 ```
 
+## Copilot CLI
+
+The [Copilot package](../distribution/copilot) includes the Remotion workflow and the local media check. In a Copilot CLI session, run:
+
+```text
+/plugin install magichourhq/skills:distribution/copilot
+```
+
+Copilot opens a browser sign-in when it connects to Magic Hour. The media check works without an account.
+
 ## Cursor
 
 For image, video and audio tools, open **Cursor Settings → Plugins** and install [Magic Hour by Cursor](https://cursor.com/marketplace/cursor/magic-hour), or run `/add-plugin magic-hour` in chat. Sign in to Magic Hour and review the access request. The [published plugin](https://github.com/cursor/plugins/tree/main/third_party/magic-hour) uses OAuth. You don't need to enter an API key.
@@ -74,16 +84,6 @@ Start a new session, inspect `/extensions list` and `/mcp`, then ask for `get_ac
 To replace the stored setting, use `gemini extensions config magic-hour`. See the [extension reference](https://geminicli.com/docs/extensions/reference/) for installation and update options.
 
 The earlier native check covered 20 skills, credential reload, account access and saved-image recovery on [revision `51ffdb3`](https://github.com/magichourhq/skills/tree/51ffdb322f5cd8f159506573427edef1e8892887) with Gemini CLI 0.66.0 on Linux ARM64.
-
-## GitHub Copilot CLI
-
-The [Copilot package](../distribution/copilot) includes the Remotion workflow and the local media check. In a Copilot CLI session, run:
-
-```text
-/plugin install magichourhq/skills:distribution/copilot
-```
-
-Copilot opens a browser sign-in when it connects to Magic Hour. The media check works without an account.
 
 ## Connect once, then create
 
