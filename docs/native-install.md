@@ -75,6 +75,16 @@ To replace the stored setting, use `gemini extensions config magic-hour`. See th
 
 The earlier native check covered 20 skills, credential reload, account access and saved-image recovery on [revision `51ffdb3`](https://github.com/magichourhq/skills/tree/51ffdb322f5cd8f159506573427edef1e8892887) with Gemini CLI 0.66.0 on Linux ARM64.
 
+## GitHub Copilot CLI
+
+The [Copilot package](../distribution/copilot) includes the Remotion workflow and the local media check. In a Copilot CLI session, run:
+
+```text
+/plugin install magichourhq/skills:distribution/copilot
+```
+
+Copilot opens a browser sign-in when it connects to Magic Hour. The media check works without an account.
+
 ## Connect once, then create
 
 If your client needs a connection, follow [connect once](quickstart.md#connect-once). Reuse an existing connection to `https://mcp.magichour.ai/` when available. Verify `get_account_info` before spending credits. Do not paste an API key into a public issue or commit it to a project.
