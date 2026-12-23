@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "magic-hour-remotion",
+  "version": "1.0.0",
+  "description": "Build Remotion videos with cached Magic Hour voiceovers, images and clips. Check finished media locally for black frames, silence and bad endings.",
+  "author": {
+    "name": "Magic Hour",
+    "url": "https://magichour.ai"
+  },
+  "homepage": "https://github.com/magichourhq/skills/tree/main/distribution/copilot",
+  "repository": "https://github.com/magichourhq/skills",
+  "license": "MIT",
+  "keywords": ["remotion", "react", "video", "ffmpeg", "media-review", "mcp"]
+}

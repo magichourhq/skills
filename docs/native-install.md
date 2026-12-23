@@ -45,6 +45,16 @@ Start a new session if the current session has not picked up the skills. Ask for
 npx skills add magichourhq/skills --agent codex
 ```
 
+## Copilot CLI
+
+The [Copilot package](../distribution/copilot) includes the Remotion workflow and the local media check. In a Copilot CLI session, run:
+
+```text
+/plugin install magichourhq/skills:distribution/copilot
+```
+
+Copilot opens a browser sign-in when it connects to Magic Hour. The media check works without an account.
+
 ## Cursor
 
 For image, video and audio tools, open **Cursor Settings → Plugins** and install [Magic Hour by Cursor](https://cursor.com/marketplace/cursor/magic-hour), or run `/add-plugin magic-hour` in chat. Sign in to Magic Hour and review the access request. The [published plugin](https://github.com/cursor/plugins/tree/main/third_party/magic-hour) uses OAuth. You don't need to enter an API key.
