@@ -1,6 +1,6 @@
 # Install the Magic Hour media plugin
 
-Choose one way to install the [Magic Hour skills](quickstart.md) in each project. Antigravity, Claude Code and Codex use your existing Magic Hour connection. The Gemini CLI extension includes both skills and a connection. In Cursor, you can install the creation tools and skills separately. The Hermes Agent plugin includes one general skill and a connection.
+Choose one way to install the [Magic Hour skills](quickstart.md) in each project. Antigravity and Codex use your existing Magic Hour connection. The Claude Code plugin and Gemini CLI extension include both skills and a connection. In Cursor, you can install the creation tools and skills separately. The Hermes Agent plugin includes one general skill and a connection.
 
 ## Antigravity
 
@@ -24,7 +24,13 @@ Run in Claude Code:
 /plugin install magic-hour@magic-hour
 ```
 
-Restart or reload plugins as your client requests. Ask:
+Restart or reload plugins as your client requests. The plugin also adds the Magic Hour connection. Sign in once from your terminal. Your browser opens, and you don't need an API key:
+
+```sh
+claude mcp login plugin:magic-hour:magic-hour
+```
+
+Then ask:
 
 > Use Magic Hour to turn this portrait into an impossible scene and animate it. Help me connect if needed, verify my account, and use my existing budget. Choose the creative details, keep me recognizable and deliver the actual video.
 

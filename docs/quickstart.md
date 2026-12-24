@@ -53,12 +53,12 @@ For **Claude's custom connector**, use the [maintained connection guide](https:/
 For coding agents with shell access (Claude Code, Codex, Gemini CLI, or scripts), the official [Magic Hour CLI](https://github.com/magichourhq/magic-hour-cli) handles browser sign-in, automatic local file uploads, polling, and downloads without loading MCP tool schemas into context:
 
 ```sh
-curl -fsSL https://magichour.ai/install.sh | sh
+brew install magichourhq/tap/mh
 mh login
 mh whoami
 ```
 
-`mh login` opens browser approval and saves an API key locally (Homebrew `brew install magichourhq/tap/mh` and Scoop on Windows are also supported). For scripts and non-interactive agents, set `MAGIC_HOUR_API_KEY` in the environment instead. Estimate credits before generating with `mh image estimate`, `mh video estimate`, or `mh audio estimate`.
+`mh login` opens browser approval and saves an API key locally (without Homebrew, use [Scoop or a checksum-verified release](https://github.com/magichourhq/magic-hour-cli#install)). For scripts and non-interactive agents, set `MAGIC_HOUR_API_KEY` in the environment instead. Estimate credits before generating with `mh image estimate`, `mh video estimate`, or `mh audio estimate`.
 
 ## Make one useful result
 
