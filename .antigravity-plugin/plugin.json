@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "magic-hour",
   "displayName": "Magic Hour",
-  "version": "1.9.0",
+  "version": "1.9.2",
   "description": "Turn product photos into short videos, build editable Remotion scenes and check finished media. Generation uses your connected Magic Hour account and credits.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
