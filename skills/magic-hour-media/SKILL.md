@@ -4,7 +4,7 @@ description: Create, edit or retrieve media when Magic Hour is requested or conf
 license: MIT
 metadata:
   author: magichourhq
-  version: "1.6.1"
+  version: "1.6.2"
 ---
 
 # Magic Hour media
@@ -35,6 +35,7 @@ Use live tool schemas, or the [API documentation index](https://docs.magichour.a
 | Put a supplied face into existing footage           | `swap_face_in_video`                                 | `wait_for_video_project`       |
 | Replace a whole character or transfer a performance | `replace_character_in_video`                         | `wait_for_video_project`       |
 | Generate video from a text description              | `create_video_from_text`                             | `wait_for_video_project`       |
+| Film with several scenes, narration or music        | `plan_film`, then the calls it returns               | `wait_for_video_project`       |
 | Match existing video to supplied replacement audio  | `create_lip_sync_video`                              | `wait_for_video_project`       |
 | Dub a clip’s original speech into a target language | `translate_video`                                    | `wait_for_video_project`       |
 | Animate a still portrait using supplied audio       | `create_talking_photo`                               | `wait_for_video_project`       |
