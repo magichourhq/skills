@@ -17,12 +17,13 @@ The plugin installs skills only. For generation, reuse your [Magic Hour MCP](htt
 
 ## Claude Code
 
-Run in Claude Code:
+Run in Claude Code 2.1.275 or later:
 
 ```text
-/plugin marketplace add magichourhq/skills
-/plugin install magic-hour@magic-hour
+/plugin install magic-hour --marketplace magichourhq/skills
 ```
+
+On an older version, run `/plugin marketplace add magichourhq/skills`, then `/plugin install magic-hour@magic-hour`.
 
 Restart or reload plugins as your client requests. The plugin also adds the Magic Hour connection. Sign in once from your terminal. Your browser opens, and you don't need an API key:
 
