@@ -1,6 +1,6 @@
 # Install the Magic Hour media plugin
 
-Choose one way to install the [Magic Hour skills](quickstart.md) in each project. Antigravity and Codex use your existing Magic Hour connection. The Claude Code plugin and Gemini CLI extension include both skills and a connection. In Cursor, you can install the creation tools and skills separately. The Hermes Agent plugin includes one general skill and a connection.
+Choose one way to install the [Magic Hour skills](quickstart.md) in each project. Antigravity uses your existing Magic Hour connection. The Claude Code and Codex plugins and the Gemini CLI extension include both skills and a connection. In Cursor, you can install the creation tools and skills separately. The Hermes Agent plugin includes one general skill and a connection.
 
 ## Antigravity
 
@@ -45,6 +45,14 @@ On a Codex CLI with `plugin marketplace` and `plugin add` support:
 codex plugin marketplace add magichourhq/skills
 codex plugin add magic-hour@magic-hour
 ```
+
+The plugin also adds the Magic Hour connection. Sign in once. Your browser opens, and you don't need an API key:
+
+```sh
+codex mcp login magic-hour
+```
+
+Already have a connection named `magic-hour`? Skip the sign-in. Codex keeps using yours.
 
 Start a new session if the current session has not picked up the skills. Ask for a Magic Hour workflow in plain language. If your Codex version does not expose these plugin commands, use the supported skill installation path:
 
