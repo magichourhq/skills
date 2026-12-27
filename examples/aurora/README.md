@@ -4,10 +4,10 @@ Original synthetic product outputs generated September 10, 2026, using Magic Hou
 
 | Output | Settings | Credits | Original project ID |
 | --- | --- | --- | --- |
-| [Generic image](generic-image.png) | Z-Image Turbo, 640 × 360, one image | 5 | `cmtvyb02800u1l101ipb9mgpa` |
-| [Guided image](guided-image.png) | Z-Image Turbo, 640 × 360, one image | 5 | `cmtvy7tir00sol101laiyl38p` |
-| [Generic video](generic-video.mp4) | LTX-2.5, 480p, 16:9, requested 1 second, audio off | 24 | `cmtvy79ue00vsi601so42e4tm` |
-| [Guided video](guided-video.mp4) | LTX-2.5, 480p, 16:9, requested 1 second, audio off | 24 + 5 for the start frame | `cmtvy8uwz00tejf01elz89v31` |
+| [Generic image](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora/generic-image.png) | Z-Image Turbo, 640 × 360, one image | 5 | `cmtvyb02800u1l101ipb9mgpa` |
+| [Guided image](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora/guided-image.png) | Z-Image Turbo, 640 × 360, one image | 5 | `cmtvy7tir00sol101laiyl38p` |
+| [Generic video](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora/generic-video.mp4) | LTX-2.5, 480p, 16:9, requested 1 second, audio off | 24 | `cmtvy79ue00vsi601so42e4tm` |
+| [Guided video](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora/guided-video.mp4) | LTX-2.5, 480p, 16:9, requested 1 second, audio off | 24 + 5 for the start frame | `cmtvy8uwz00tejf01elz89v31` |
 
 Both MP4s contain H.264 video at 854 × 480 with an encoded duration of 1.041667 seconds. Credit amounts are historical charges for these runs, not current price quotes.
 

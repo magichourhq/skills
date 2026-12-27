@@ -8,9 +8,9 @@ Run September 12, 2026 UTC through the authenticated Magic Hour creation MCP. On
 
 | Source                                                         | Edited start frame                                                                              |
 | -------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| ![Original fictional portrait](../midnight-remix/portrait.png) | ![Same fictional subject at a midnight station beside a floating golden fish](guided-still.png) |
+| ![Original fictional portrait](../midnight-remix/portrait.png) | ![Same fictional subject at a midnight station beside a floating golden fish](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/first-video/guided-still.png) |
 
-**Watch:** [direct five-second video](direct.mp4) · [guided five-second video, including the fade](guided.mp4) · [three-second alternative, cropped to 9:16](guided-short.mp4).
+**Watch:** [direct five-second video](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/first-video/direct.mp4) · [guided five-second video, including the fade](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/first-video/guided.mp4) · [three-second alternative, cropped to 9:16](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/first-video/guided-short.mp4).
 
 ## Same brief and video settings
 
@@ -46,9 +46,9 @@ On October 12, 2026, the bundled quality inspector was rerun on the existing `gu
 
 | First decoded frame | Final decoded frame |
 | --- | --- |
-| ![Opening frame with visible face and fish](review/first-frame.jpg) | ![Final frame showing the unwanted ending fade](review/last-frame.jpg) |
+| ![Opening frame with visible face and fish](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/first-video/review/first-frame.jpg) | ![Final frame showing the unwanted ending fade](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/first-video/review/last-frame.jpg) |
 
-[Contact sheet](review/contact-sheet.jpg) samples the clip but does not replace endpoint inspection. Both retained endpoint JPEGs matched separate extractions of source frames 0 and 120 byte for byte with the same scale and JPEG settings. Black detection still returned no segments; the ending fade remains a failed creative criterion. This verifies the inspection artifacts, not full-speed playback, audio, a repaired generation or customer acceptance.
+[Contact sheet](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/first-video/review/contact-sheet.jpg) samples the clip but does not replace endpoint inspection. Both retained endpoint JPEGs matched separate extractions of source frames 0 and 120 byte for byte with the same scale and JPEG settings. Black detection still returned no segments; the ending fade remains a failed creative criterion. This verifies the inspection artifacts, not full-speed playback, audio, a repaired generation or customer acceptance.
 
 The local second edit retains only the first three seconds and removes eight rows from each vertical edge to produce exact 720 × 1280 framing. The face and fish remain inside that crop in inspected frames. It costs zero additional generation credits and leaves the clean original intact:
 

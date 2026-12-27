@@ -2,16 +2,16 @@
 
 Created September 11, 2026 UTC with authenticated Magic Hour MCP and local composition. This is an original fictional product-page example, not a real perfume listing or a platform compliance certification. It exercises `magic-hour-marketplace-images` and `magic-hour-brand-kit` version 1.0.0.
 
-![Finished AURORA brand card](brand-card.png)
+![Finished AURORA brand card](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-listing/brand-card.png)
 
 ## What you can use and inspect
 
 | File                               | Actual deliverable                                                                               |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------ |
-| [catalog.png](catalog.png)         | Untouched 2048 × 2048 MCP image-editor output; the clean main product image                      |
-| [detail.png](detail.png)           | 1080 × 1080 secondary detail layout, cropped from the accepted catalog image                     |
-| [brand-card.png](brand-card.png)   | 1440 × 1080 secondary brand layout with exact locally composed copy                              |
-| [brand-guide.pdf](brand-guide.pdf) | Three rendered and visually inspected pages: application, identity rules and reusable files      |
+| [catalog.png](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-listing/catalog.png)         | Untouched 2048 × 2048 MCP image-editor output; the clean main product image                      |
+| [detail.png](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-listing/detail.png)           | 1080 × 1080 secondary detail layout, cropped from the accepted catalog image                     |
+| [brand-card.png](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-listing/brand-card.png)   | 1440 × 1080 secondary brand layout with exact locally composed copy                              |
+| [brand-guide.pdf](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-listing/brand-guide.pdf) | Three rendered and visually inspected pages: application, identity rules and reusable files      |
 | [wordmark.svg](wordmark.svg)       | Original geometric mark and editable text; a new concept, not a replacement for the bottle label |
 | [render.py](render.py)             | Editable copy, colors, geometry and export source; no network or generation calls                |
 
@@ -19,7 +19,7 @@ The brand uses midnight `#101D38`, cobalt `#2057BD`, ice `#EAF2FA`, white space 
 
 ## Actual generation
 
-Source: the [original AURORA still](../aurora/guided-image.png), a 640 × 360 synthetic image from the [first case](../aurora). It was uploaded unchanged, then passed to `ai_image_editor_create_image`.
+Source: the [original AURORA still](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora/guided-image.png), a 640 × 360 synthetic image from the [first case](../aurora). It was uploaded unchanged, then passed to `ai_image_editor_create_image`.
 
 - Model: `gpt-image-2`; requested resolution `2k`, ratio `1:1`, image count `1`.
 - Project: `cmtwftd6t004dlk012yajt9og`; created at `2026-09-11T04:09:39.845Z`.
