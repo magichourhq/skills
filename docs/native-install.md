@@ -42,9 +42,11 @@ Plugin skills are namespaced. For an explicit invocation, use `/magic-hour:magic
 On a Codex CLI with `plugin marketplace` and `plugin add` support:
 
 ```sh
-codex plugin marketplace add magichourhq/skills
+codex plugin marketplace add magichourhq/skills --sparse .agents --sparse .codex-plugin --sparse assets --sparse skills
 codex plugin add magic-hour@magic-hour
 ```
+
+`--sparse` skips about 70 MB of older example media that Codex would otherwise download. If your version doesn't recognize it, update Codex.
 
 The plugin also adds the Magic Hour connection. Sign in once. Your browser opens, and you don't need an API key:
 
