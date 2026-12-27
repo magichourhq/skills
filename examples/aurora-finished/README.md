@@ -1,10 +1,10 @@
 # AURORA: exact layout after generation
 
-![Square AURORA ad layout](poster.png)
+![Square AURORA ad layout](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-finished/poster.png)
 
-[Play the six-second export](finished-ad.mp4).
+[Play the six-second export](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-finished/finished-ad.mp4).
 
-This fictional creative uses the existing [guided Magic Hour video](../aurora/guided-video.mp4), project `cmtvy8uwz00tejf01elz89v31`. The source was generated through the web interface; finishing used local FFmpeg on September 10, 2026. No additional generation credits were spent. Headline and CTA are example copy, not claims about a real product.
+This fictional creative uses the existing [guided Magic Hour video](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora/guided-video.mp4), project `cmtvy8uwz00tejf01elz89v31`. The source was generated through the web interface; finishing used local FFmpeg on September 10, 2026. No additional generation credits were spent. Headline and CTA are example copy, not claims about a real product.
 
 The finished file is 1080×1080 H.264, 24 fps, six seconds, silent. The source remains at its native 854×480 inside the canvas: it is not stretched or upscaled. Its 25 source frames provide approximately 1.04 seconds of generated motion, followed by a deliberate final-frame hold. This is **not** a six-second generated-video demonstration. The source watermark remains visible, so this is a finishing example rather than a watermark-free production ad. The larger canvas does not add source detail.
 
