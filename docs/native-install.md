@@ -17,14 +17,13 @@ The plugin installs skills only. For generation, reuse your [Magic Hour MCP](htt
 
 ## Claude Code
 
-Run these commands in your terminal:
+Run in Claude Code 2.1.275 or later:
 
-```sh
-claude plugin marketplace add magichourhq/skills --sparse .claude-plugin assets skills
-claude plugin install magic-hour@magic-hour
+```text
+/plugin install magic-hour --marketplace magichourhq/skills
 ```
 
-`--sparse` leaves out the 76 MB of example media. Without it, the install can time out on a slow connection. If your version doesn't recognize `--sparse`, update Claude Code.
+On an older version, run `/plugin marketplace add magichourhq/skills`, then `/plugin install magic-hour@magic-hour`.
 
 Restart or reload plugins as your client requests. The plugin also adds the Magic Hour connection. Sign in once from your terminal. Your browser opens, and you don't need an API key:
 
@@ -40,14 +39,14 @@ Plugin skills are namespaced. For an explicit invocation, use `/magic-hour:magic
 
 ## Codex
 
-Run these commands in your terminal:
+On a Codex CLI with `plugin marketplace` and `plugin add` support:
 
 ```sh
 codex plugin marketplace add magichourhq/skills --sparse .agents --sparse .codex-plugin --sparse assets --sparse skills
 codex plugin add magic-hour@magic-hour
 ```
 
-`--sparse` leaves out the 76 MB of example media. If your version doesn't recognize it, update Codex.
+`--sparse` skips about 70 MB of older example media that Codex would otherwise download. If your version doesn't recognize it, update Codex.
 
 The plugin also adds the Magic Hour connection. Sign in once. Your browser opens, and you don't need an API key:
 

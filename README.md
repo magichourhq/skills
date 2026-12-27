@@ -36,7 +36,7 @@ Choose your agent; this installs the photo-to-video workflow. Use the cookbook b
 
 ## Choose your workflow
 
-Using Claude Code? [Install the plugin](docs/native-install.md#claude-code) to add every skill and a Magic Hour connection.
+Using Claude Code? Run `/plugin install magic-hour --marketplace magichourhq/skills` to add every skill and a Magic Hour connection, then [sign in](docs/native-install.md#claude-code).
 
 Prefer another native plugin? See [installation for Antigravity, Claude Code, Codex, Cursor, Gemini CLI and Hermes Agent](docs/native-install.md) to choose how to add skills and connect your account.
 
