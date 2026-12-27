@@ -66,7 +66,7 @@ Wait for the video. Watch the whole clip for identity drift, extra turns, surpri
 
 **Second edit:** change only the crop or trim an unwanted ending locally from accepted footage when that satisfies the brief. Do not buy another generation for a new filename or export size. If the motion itself fails, explain the miss and revise only within the remaining authorized budget.
 
-**Existing evidence:** [keyframe](keyframe.png), [performance](performance.mp4) and [vertical export](remix.mp4). The historical take turns farther than requested; it is not an exact motion-control pass.
+**Existing evidence:** [keyframe](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/keyframe.png), [performance](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/performance.mp4) and [vertical export](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/remix.mp4). The historical take turns farther than requested; it is not an exact motion-control pass.
 
 ## 2. Accepted performance → a different face
 
@@ -124,7 +124,7 @@ Wait, download, watch and listen through the final word. Check pronunciation, mo
 
 **Second edit:** keep the accepted recording when changing the portrait. Keep the clean talking clip when changing captions. A new recording changes the performance and requires the appropriate new video job; a caption change does not require recreating the talking head.
 
-**Existing evidence:** [talking clip](talking-photo.mp4) and [recording](speech.wav). Historical stream/frame checks do not establish audible pronunciation or synchronization.
+**Existing evidence:** [talking clip](talking-photo.mp4) and [recording](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/speech.wav). Historical stream/frame checks do not establish audible pronunciation or synchronization.
 
 ## 4. Existing footage + replacement recording → dialogue remix
 
@@ -154,7 +154,7 @@ Your replacement audio and source clip must cover the chosen interval. Do not lo
 
 **Second edit:** reuse the original source performance and the newly approved recording. Avoid repeatedly lip-syncing an already modified output when the original remains available. Save the full clean master before captions.
 
-**Existing evidence:** [historical Lip Sync output](lip-sync.mp4) used `standard`, not this recipe's `lite`. Its video stream was slightly shorter than the audio, and listening review remains outstanding. This request corrects mode selection; no new output-quality result is claimed.
+**Existing evidence:** [historical Lip Sync output](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/lip-sync.mp4) used `standard`, not this recipe's `lite`. Its video stream was slightly shorter than the audio, and listening review remains outstanding. This request corrects mode selection; no new output-quality result is claimed.
 
 ## Add captions to an accepted spoken clip
 

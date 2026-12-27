@@ -1,6 +1,6 @@
 # AURORA: reference editing, placement, and recovery
 
-Generated September 10, 2026 in the signed-in Magic Hour web app. Every edit started from the same [original AURORA image](../aurora/guided-image.png), project `cmtvy7tir00sol101laiyl38p`. None used the preceding edit as its source. These are original, unretouched generated files.
+Generated September 10, 2026 in the signed-in Magic Hour web app. Every edit started from the same [original AURORA image](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora/guided-image.png), project `cmtvy7tir00sol101laiyl38p`. None used the preceding edit as its source. These are original, unretouched generated files.
 
 This case tests the image-editing and campaign-kit decision process. It is not an installed-agent MCP evaluation, a statistically controlled comparison, or evidence of superiority over another provider. The baseline already contains the intended preservation constraints. Seeds were not controlled. Changing models confounds any prompt comparison.
 
@@ -10,17 +10,17 @@ All requests used one image and the 640px setting. Dimensions below come from th
 
 | Attempt | Model | Requested ratio | Actual dimensions | Credits | Observed result |
 | --- | --- | --- | --- | --- | --- |
-| [Baseline catalog](baseline-flux.png) | Flux 2 Klein | 1:1 | 640×384 | 5 | White background and readable label, but wrong ratio and a strong shadow behind the cap. Rejected as a square deliverable. |
-| [Guided catalog](guided-flux.png) | Flux 2 Klein | 1:1 | 640×384 | 5 | Wrong ratio again; more frontal viewpoint and much brighter glass/cap than the reference. Longer instructions did not improve preservation. Rejected. |
-| [Catalog recovery](catalog-qwen.png) | Qwen Edit | 1:1 | 640×640 | 10 | Correct square file, full centered bottle, one readable AURORA label, recognizable cap and silhouette, and contact shadow. Useful catalog preview; relighting changes the apparent glass and label colors. |
-| [Vertical placement](vertical-qwen.png) | Qwen Edit | 9:16 | 360×640 | 10 | Correct ratio, readable label, complete bottle, and clear upper third. Cap starts above the midpoint, so the stricter “whole bottle in the lower half” instruction was not met. |
-| [Vertical refinement](vertical-refined-qwen.png) | Qwen Edit | 9:16 | 360×640 | 10 | Smaller bottle and more clear space, but cap still starts above the midpoint. The precise lower-45-percent condition remains unmet. No further attempts. |
+| [Baseline catalog](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-edits/baseline-flux.png) | Flux 2 Klein | 1:1 | 640×384 | 5 | White background and readable label, but wrong ratio and a strong shadow behind the cap. Rejected as a square deliverable. |
+| [Guided catalog](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-edits/guided-flux.png) | Flux 2 Klein | 1:1 | 640×384 | 5 | Wrong ratio again; more frontal viewpoint and much brighter glass/cap than the reference. Longer instructions did not improve preservation. Rejected. |
+| [Catalog recovery](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-edits/catalog-qwen.png) | Qwen Edit | 1:1 | 640×640 | 10 | Correct square file, full centered bottle, one readable AURORA label, recognizable cap and silhouette, and contact shadow. Useful catalog preview; relighting changes the apparent glass and label colors. |
+| [Vertical placement](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-edits/vertical-qwen.png) | Qwen Edit | 9:16 | 360×640 | 10 | Correct ratio, readable label, complete bottle, and clear upper third. Cap starts above the midpoint, so the stricter “whole bottle in the lower half” instruction was not met. |
+| [Vertical refinement](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-edits/vertical-refined-qwen.png) | Qwen Edit | 9:16 | 360×640 | 10 | Smaller bottle and more clear space, but cap still starts above the midpoint. The precise lower-45-percent condition remains unmet. No further attempts. |
 
 Total new spend: **40 credits** for all five attempts, including failures. The existing reference originally cost another 5 credits. No credits were purchased. The vertical images can serve a layout requiring an empty upper third, but must not be represented as passing the stricter midpoint constraint. These are small previews, not validated final-resolution campaign exports.
 
 | Original reference | Square catalog recovery | Vertical preview, with placement limitation |
 | --- | --- | --- |
-| ![Original blue AURORA bottle](../aurora/guided-image.png) | ![Square catalog image](catalog-qwen.png) | ![Vertical AURORA preview](vertical-refined-qwen.png) |
+| ![Original blue AURORA bottle](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora/guided-image.png) | ![Square catalog image](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-edits/catalog-qwen.png) | ![Vertical AURORA preview](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-edits/vertical-refined-qwen.png) |
 
 ## Exact prompts
 

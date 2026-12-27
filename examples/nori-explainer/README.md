@@ -2,9 +2,9 @@
 
 Created September 11, 2026 UTC with authenticated Magic Hour speech and image-to-video generation, previously accepted original images and local assembly. This exercises `magic-hour-explainer-video` version 1.0.0. **The audio has not received a listening review:** this agent environment does not support audio input. Do not treat it as an approved voice-quality example.
 
-[Watch the 19.31-second MP4](explainer.mp4) · [Original narration](narration.wav) · [Editable render source](render.py) · [Exact timeline](timeline.ffconcat)
+[Watch the 19.31-second MP4](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-explainer/explainer.mp4) · [Original narration](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-explainer/narration.wav) · [Editable render source](render.py) · [Exact timeline](timeline.ffconcat)
 
-![First scene](scene-1.png)
+![First scene](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-explainer/scene-1.png)
 
 ## Source and script
 
@@ -24,7 +24,7 @@ Voice: the API's **GLaDOS** synthetic preset, used as a labeled fictional robot 
 
 ## Approved image to actual motion
 
-The accepted [greenhouse still](../nori-character/greenhouse-baseline.png) was uploaded unchanged and passed to `image_to_video_create_video`: `ltx-2.3`, `720p`, requested 5 seconds, audio off. Project `cmtwg768w008rko01524sk1kj` completed for **240 credits**. Its [untouched MP4](greenhouse-motion.mp4) is 720 × 720, 24 fps, 121 frames, 5.041667 seconds. One attempt; no discarded motion runs. Total new generation cost for this case is **268 credits**.
+The accepted [greenhouse still](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-character/greenhouse-baseline.png) was uploaded unchanged and passed to `image_to_video_create_video`: `ltx-2.3`, `720p`, requested 5 seconds, audio off. Project `cmtwg768w008rko01524sk1kj` completed for **240 credits**. Its [untouched MP4](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-explainer/greenhouse-motion.mp4) is 720 × 720, 24 fps, 121 frames, 5.041667 seconds. One attempt; no discarded motion runs. Total new generation cost for this case is **268 credits**.
 
 Exact motion prompt:
 

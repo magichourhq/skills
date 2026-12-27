@@ -14,12 +14,12 @@ Calls ran through the authenticated hosted MCP. The agent submitted each job onc
 
 ## Inspect the outputs
 
-![Original Nori identity anchor](anchor.png)
+![Original Nori identity anchor](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-character/anchor.png)
 
 | Scene          | Shorter reference-based prompt                                                                   | Added identity paragraph                                                                        |
 | -------------- | ------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
-| Greenhouse     | ![Nori watering a seedling, with two scarf ends and two chest fittings](greenhouse-baseline.png) | ![Nori watering a seedling, with extra scarf ends and one chest fitting](greenhouse-guided.png) |
-| Moonlit garden | ![Nori on a bench with no scarf ends visible](garden-baseline.png)                               | ![Nori on a bench with two scarf ends visible](garden-guided.png)                               |
+| Greenhouse     | ![Nori watering a seedling, with two scarf ends and two chest fittings](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-character/greenhouse-baseline.png) | ![Nori watering a seedling, with extra scarf ends and one chest fitting](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-character/greenhouse-guided.png) |
+| Moonlit garden | ![Nori on a bench with no scarf ends visible](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-character/garden-baseline.png)                               | ![Nori on a bench with two scarf ends visible](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-character/garden-guided.png)                               |
 
 Agent visual inspection, not blind human scoring:
 
@@ -55,10 +55,10 @@ Append one space and the following paragraph to its scene prompt:
 
 | Output                                             | Project ID                  | Credits charged |
 | -------------------------------------------------- | --------------------------- | --------------- |
-| [anchor.png](anchor.png)                           | `cmtw919u801f4ip011j04s2q5` | 5               |
-| [greenhouse-baseline.png](greenhouse-baseline.png) | `cmtw93p9j00icit011g8ti109` | 10              |
-| [greenhouse-guided.png](greenhouse-guided.png)     | `cmtw952ov00scj201jmql01n3` | 10              |
-| [garden-baseline.png](garden-baseline.png)         | `cmtw968wx01indm010herk8tb` | 10              |
-| [garden-guided.png](garden-guided.png)             | `cmtw97pqc00f1f501tcdvqhtt` | 10              |
+| [anchor.png](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-character/anchor.png)                           | `cmtw919u801f4ip011j04s2q5` | 5               |
+| [greenhouse-baseline.png](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-character/greenhouse-baseline.png) | `cmtw93p9j00icit011g8ti109` | 10              |
+| [greenhouse-guided.png](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-character/greenhouse-guided.png)     | `cmtw952ov00scj201jmql01n3` | 10              |
+| [garden-baseline.png](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-character/garden-baseline.png)         | `cmtw968wx01indm010herk8tb` | 10              |
+| [garden-guided.png](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-character/garden-guided.png)             | `cmtw97pqc00f1f501tcdvqhtt` | 10              |
 
 This validates real image creation, upload, editing, asynchronous completion and download over MCP, plus the visible observations above. It does not validate animation, every character type, installed-agent A/B performance, audience response or retention. See the [character-consistency skill](../../skills/magic-hour-character-consistency).

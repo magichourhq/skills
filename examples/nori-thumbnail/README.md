@@ -6,12 +6,12 @@ Run by Magic Hour on 2026-09-11 UTC through the authenticated hosted MCP. Two im
 
 | Direct request                                                                          | Planned visual + composed headline                                       |
 | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| ![Direct thumbnail with headline, robot, three inset scenes and extra copy](direct.png) | ![Finished cover with one large robot and the exact headline](cover.png) |
-| ![Direct thumbnail at 160 by 90](direct-small.png)                                      | ![Finished cover at 160 by 90](cover-small.png)                          |
+| ![Direct thumbnail with headline, robot, three inset scenes and extra copy](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-thumbnail/direct.png) | ![Finished cover with one large robot and the exact headline](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-thumbnail/cover.png) |
+| ![Direct thumbnail at 160 by 90](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-thumbnail/direct-small.png)                                      | ![Finished cover at 160 by 90](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-thumbnail/cover-small.png)                          |
 
 ## Source and settings
 
-Both calls used the same [original Nori anchor](../nori-character/anchor.png), an original fictional robot generated for our character case. Its source job and five-credit cost are recorded there. No real person's image, customer asset or competitor output was used.
+Both calls used the same [original Nori anchor](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-character/anchor.png), an original fictional robot generated for our character case. Its source job and five-credit cost are recorded there. No real person's image, customer asset or competitor output was used.
 
 | Field                             | Both runs                                                                                 |
 | --------------------------------- | ----------------------------------------------------------------------------------------- |
@@ -34,7 +34,7 @@ Creation was submitted at 02:20 UTC and both completed files were retrieved at 0
 
 > Create a 16:9 editorial tutorial cover using the supplied robot reference. One large waist-up robot on the right half, with both antenna tips inside the frame and a calm curious expression. Keep its original watercolor-and-ink appearance, dark face panel, two amber oval eyes, blue scarf and red square chest detail. Suggest a greenhouse with just a few soft leaf shapes behind it; simplify small background detail. Keep the left 45 percent as uninterrupted dark navy negative space for a separate headline. Give the silver face a clear light silhouette against the dark background. No words, letters, logos, panels, arrows or extra characters.
 
-The [uncomposed planned image](planned.png) preserves two eyes, two antennae, two scarf ends and the red chest detail. The scarf enters the requested left region near its lower edge; the delivered text layout avoids it. Background detail is greater than the prompt's “few soft leaf shapes,” and the lower body is intentionally cropped. It is usable for this cover, not an exact-identity or pixel-placement guarantee.
+The [uncomposed planned image](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/nori-thumbnail/planned.png) preserves two eyes, two antennae, two scarf ends and the red chest detail. The scarf enters the requested left region near its lower edge; the delivered text layout avoids it. Background detail is greater than the prompt's “few soft leaf shapes,” and the lower body is intentionally cropped. It is usable for this cover, not an exact-identity or pixel-placement guarantee.
 
 ## Reproduce the finished cover
 

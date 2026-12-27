@@ -12,9 +12,9 @@ Connect your agent to the Magic Hour creation MCP at `https://mcp.magichour.ai/`
 
 [Find your use case: photo animation, face/body swaps, music, performance, editing and finishing →](docs/use-cases.md)
 
-[![Animate a portrait, change its face, or replace the performer with a fox conductor](examples/midnight-remix/preview.gif)](examples/midnight-remix)
+[![Animate a portrait, change its face, or replace the performer with a fox conductor](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/preview.gif)](examples/midnight-remix)
 
-One scene, three treatments: [animate the photo](examples/midnight-remix/remix.mp4), [change the face](examples/midnight-remix/face-swap.mp4), or [replace the character](examples/midnight-remix/character-replace.mp4). Actual MCP outputs; [all inputs, prompts, costs and limitations](examples/midnight-remix).
+One scene, three treatments: [animate the photo](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/remix.mp4), [change the face](examples/midnight-remix/face-swap.mp4), or [replace the character](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/character-replace.mp4). Actual MCP outputs; [all inputs, prompts, costs and limitations](examples/midnight-remix).
 
 ## Start here
 
@@ -154,9 +154,11 @@ These are instructions for real jobs, with inputs, creative decisions, recovery 
 
 These are original Magic Hour web-app and authenticated MCP outputs plus a local finishing example. Every case links to inputs, exact prompts, settings and limitations.
 
+Most example media is kept in an earlier commit so installs stay small. To re-run a local recipe, use a full clone and restore the files with `git checkout faabe19 -- examples`.
+
 | Approved product still                                                      | Edited catalog image                                                                           | Finished layout                                                                      |
 | --------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| ![Blue AURORA bottle with space for copy](examples/aurora/guided-image.png) | ![AURORA bottle edited onto a square white background](examples/aurora-edits/catalog-qwen.png) | ![Square AURORA ad with exact headline and CTA](examples/aurora-finished/poster.png) |
+| ![Blue AURORA bottle with space for copy](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora/guided-image.png) | ![AURORA bottle edited onto a square white background](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-edits/catalog-qwen.png) | ![Square AURORA ad with exact headline and CTA](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/aurora-finished/poster.png) |
 | [Image + motion comparison](examples/aurora)                                | [All five editing attempts](examples/aurora-edits)                                             | [MP4 + editable copy + render recipe](examples/aurora-finished)                      |
 
 The guided video retains one readable label where the generic example duplicates it. Two editing attempts ignored the square setting; switching models corrected it. Two vertical edits still missed exact placement, which informed the separate layout step. Those failures are included, not discarded.

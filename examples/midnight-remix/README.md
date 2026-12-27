@@ -8,9 +8,9 @@ An original portrait becomes a train platform full of floating koi, then a movin
 
 ## Watch and try it
 
-[![Three generated clips: original performance on the left, changed face in the middle, fox conductor on the right](preview.gif)](remix.mp4)
+[![Three generated clips: original performance on the left, changed face in the middle, fox conductor on the right](https://github.com/magichourhq/skills/raw/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/preview.gif)](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/remix.mp4)
 
-Left: [animated scene](remix.mp4). Center: [new face](face-swap.mp4). Right: [new character](character-replace.mp4). The preview shows the first five seconds at reduced size and frame rate; inspect the original MP4s below for quality. It does not imply identical gesture timing.
+Left: [animated scene](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/remix.mp4). Center: [new face](face-swap.mp4). Right: [new character](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/character-replace.mp4). The preview shows the first five seconds at reduced size and frame rate; inspect the original MP4s below for quality. It does not imply identical gesture timing.
 
 Attach your portrait to a connected agent with the [Image-to-Video skill](../../skills/magic-hour-image-to-video) and ask:
 
@@ -25,17 +25,17 @@ Then attach another face or character: “Use this face in the accepted clip,”
 | Step                                     | Files                                          | Model or mode                                        | Final credits |
 | ---------------------------------------- | ---------------------------------------------- | ---------------------------------------------------- | ------------: |
 | Original fictional portrait              | [portrait.png](portrait.png)                   | nano-banana-2-lite, 1k, 9:16                         |            50 |
-| Change the setting, preserve the person  | [keyframe.png](keyframe.png)                   | nano-banana-2-lite, 1k, 9:16                         |            50 |
-| Original alternate identity              | [alternate-face.png](alternate-face.png)       | nano-banana-2-lite, 1k, square                       |            50 |
-| Elevator opens onto the moon             | [moon-elevator.mp4](moon-elevator.mp4)         | ltx-2.3, 720p, 5 seconds, silent                     |           240 |
-| Animate the accepted koi frame           | [performance.mp4](performance.mp4)             | ltx-2.3, 720p, 5 seconds, silent                     |           240 |
-| Original station announcement            | [speech.wav](speech.wav)                       | Voice Generator, GLaDOS preset                       |             5 |
+| Change the setting, preserve the person  | [keyframe.png](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/keyframe.png)                   | nano-banana-2-lite, 1k, 9:16                         |            50 |
+| Original alternate identity              | [alternate-face.png](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/alternate-face.png)       | nano-banana-2-lite, 1k, square                       |            50 |
+| Elevator opens onto the moon             | [moon-elevator.mp4](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/moon-elevator.mp4)         | ltx-2.3, 720p, 5 seconds, silent                     |           240 |
+| Animate the accepted koi frame           | [performance.mp4](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/performance.mp4)             | ltx-2.3, 720p, 5 seconds, silent                     |           240 |
+| Original station announcement            | [speech.wav](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/speech.wav)                       | Voice Generator, GLaDOS preset                       |             5 |
 | Replace the face in the performance      | [face-swap.mp4](face-swap.mp4)                 | Face Swap v2, all-faces, 0–5 seconds                 |           120 |
 | Animate the portrait to speech           | [talking-photo.mp4](talking-photo.mp4)         | Talking Photo realistic, full audio interval         |           190 |
-| Original fox conductor reference         | [character.png](character.png)                 | nano-banana-2-lite, 1k, 9:16                         |            50 |
-| Replace the whole performer              | [character-replace.mp4](character-replace.mp4) | Character Replace, replace/auto, 720p, 0–5 seconds   |           480 |
-| Restyle the original performance         | [video-edit.mp4](video-edit.mp4)               | Video Editor ltx-2.3, 720p, 0–5 seconds              |           180 |
-| Replace speech on the moving performance | [lip-sync.mp4](lip-sync.mp4)                   | Lip Sync standard, 24 fps limit, full audio interval |            95 |
+| Original fox conductor reference         | [character.png](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/character.png)                 | nano-banana-2-lite, 1k, 9:16                         |            50 |
+| Replace the whole performer              | [character-replace.mp4](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/character-replace.mp4) | Character Replace, replace/auto, 720p, 0–5 seconds   |           480 |
+| Restyle the original performance         | [video-edit.mp4](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/video-edit.mp4)               | Video Editor ltx-2.3, 720p, 0–5 seconds              |           180 |
+| Replace speech on the moving performance | [lip-sync.mp4](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/lip-sync.mp4)                   | Lip Sync standard, 24 fps limit, full audio interval |            95 |
 
 [Exact prompts, input dependencies, settings and project IDs →](requests.json). Each reference is included so reproducing a downstream operation does not require regenerating it. The portrait is fictional; it is not a real customer's likeness. The speech is the original line “Welcome aboard. The next stop is the moon.” using the named synthetic character preset; no endorsement or affiliation is implied.
 
@@ -77,7 +77,7 @@ Use the live tool schemas before spending: model availability and prices can cha
 
 Submit the chosen operation once, save its ID and use the matching wait/retrieve tool. A wait timeout does not require another paid creation. Every created job in this case is included above. To try only recasting, upload the included performance and chosen identity; the other generation steps are unnecessary.
 
-The [vertical export](remix.mp4) uses all 121 generated frames, at original speed, with eight pixels cropped from the top and bottom to make an exact 720 × 1280 canvas. Subject and fish stay within this crop in the reviewed frames. It contains no soundtrack, caption, held-frame extension or extra generation. Run from this folder with FFmpeg installed:
+The [vertical export](https://github.com/magichourhq/skills/blob/faabe19161477c7c97fe7fd2cb29ee7bdc0468db/examples/midnight-remix/remix.mp4) uses all 121 generated frames, at original speed, with eight pixels cropped from the top and bottom to make an exact 720 × 1280 canvas. Subject and fish stay within this crop in the reviewed frames. It contains no soundtrack, caption, held-frame extension or extra generation. Run from this folder with FFmpeg installed:
 
 ```sh
 ffmpeg -i performance.mp4 -vf 'crop=720:1280:0:8,setsar=1' -c:v libx264 -crf 18 -preset fast -pix_fmt yuv420p -an -movflags +faststart remix.mp4
