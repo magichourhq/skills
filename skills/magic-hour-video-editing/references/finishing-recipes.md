@@ -36,10 +36,14 @@ Review the seam for clipped consonants, unwanted silence, abrupt ambience and mi
 
 ## Put licensed music under speech
 
-Use only the requested, authorized music. The source below must have speech audio. The music loops while the speech remains the first, duration-controlling mix input; no picture trim is implied.
+Use only the requested, authorized music. The source below must have speech audio. This command opens `master.mp4` twice locally. It reads speech from the first input and copies the picture from the last. Reading them separately avoids an early audio cutoff seen in FFmpeg 6.1.1.
+
+`apad` adds silence only to the compressor’s control signal. That keeps the music playing under the final word while `duration=first` stops the mix at the end of the original speech track.
 
 ```bash
-ffmpeg -i master.mp4 -stream_loop -1 -i licensed-music.wav -filter_complex "[0:a]asplit=2[voice][key];[1:a]volume=0.2[music];[music][key]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[ducked];[voice][ducked]amix=inputs=2:duration=first:normalize=0[a]" -map 0:v:0 -map '[a]' -c:v copy -c:a aac -movflags +faststart mixed.mp4
+ffmpeg -i master.mp4 -stream_loop -1 -i licensed-music.wav -i master.mp4 \
+  -filter_complex "[0:a]asplit=2[voice][key];[key]apad[detector];[1:a]volume=0.2[music];[music][detector]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[ducked];[voice][ducked]amix=inputs=2:duration=first:normalize=0[a]" \
+  -map 2:v:0 -map '[a]' -c:v copy -c:a aac -movflags +faststart mixed.mp4
 ```
 
 Treat those levels as a starting point. Listen for intelligibility, pumping, clipping and the ending. A shorter speech track may leave a deliberate picture tail; decide its soundtrack rather than trimming automatically. For a silent source, choose an explicit soundtrack instead of using the speech-ducking recipe.
